@@ -1,0 +1,70 @@
+# Output and generated files
+results/
+results/_lineage/
+results/_tracker/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+node_modules/
+dist/
+build/
+
+# Database credentials
+*.env
+.env.*
+config/local_db.yaml
+config/db_credentials.json
+
+# CodeWhale / LLM agent runtime state
+.deepseek/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data exports (large files, store in git-lfs or external storage)
+*.csv
+*.parquet
+*.dta
+*.sav
+*.rds
+*.rda
+
+# Logs
+*.log
+results/logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Plotly/interactive (can get large)
+*.html
+
+# Paper extraction artifacts
+papers/*/*_origin.pdf
+papers/*/*_content_list*.json
+papers/*/*_model.json
+papers/*/block_list.json
+papers/*/layout.json
+papers/*/images/
+
+# renv
+renv/
+renv.lock
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Obsidian (if storing locally)
+.obsidian/
